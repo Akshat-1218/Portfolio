@@ -2,6 +2,10 @@
 
 A personal portfolio showcasing my background, experience, technical skills, projects, certificates, and contact information.
 
+## Live site
+
+[View the portfolio](https://akshat-pandey-portfolio.vercel.app)
+
 ## Built with
 
 - React
