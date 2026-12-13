@@ -1,0 +1,174 @@
+.whoami-section {
+  color: #fff;
+  padding: 70px 0;
+}
+
+.whoami-sub-heading {
+  font-family: "Inter", sans-serif;
+  letter-spacing: 0.35em;
+  font-size: 0.75rem;
+  color: var(--hs-accent, #c46b1f);
+  font-weight: 400;
+
+  display: flex;
+  justify-content: center;
+  width: 100%;       
+  margin: 0 auto 30px;
+  text-transform: uppercase;
+}
+
+.whoami-content {
+  display: flex;
+  justify-content: center;
+  padding: 0 24px;      
+}
+
+.whoami-inner {
+  width: 100%;
+  max-width: 1200px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.split {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  text-align: left;
+
+  width: 60%;
+  font-size: clamp(1.1rem, 2.8vw, 2.2rem);
+  line-height: clamp(1.9rem, 4.4vw, 4rem);
+  margin: 0;
+}
+
+.whoami-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 32%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border: 1px solid rgba(196, 107, 31, 0.4);
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at center, rgba(196, 107, 31, 0.15), transparent 58%),
+    linear-gradient(145deg, #191715, #080808 72%);
+  box-shadow: inset 0 0 48px rgba(196, 107, 31, 0.08), 0 20px 50px rgba(0, 0, 0, 0.28);
+}
+
+.whoami-visual::before,
+.whoami-visual::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px solid rgba(196, 107, 31, 0.24);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.whoami-visual::before {
+  width: 76%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%) rotate(-28deg) scaleY(0.7);
+}
+
+.whoami-visual::after {
+  width: 90%;
+  aspect-ratio: 1;
+  border-color: rgba(255, 255, 255, 0.08);
+  transform: translate(-50%, -50%) rotate(28deg) scaleY(0.7);
+}
+
+.whoami-visual-eyebrow,
+.whoami-visual-caption {
+  position: absolute;
+  z-index: 1;
+  font-family: "Inter", sans-serif;
+  color: rgba(255, 255, 255, 0.58);
+  letter-spacing: 0.18em;
+}
+
+.whoami-visual-eyebrow {
+  top: 9%;
+  font-size: 0.62rem;
+}
+
+.whoami-monogram {
+  position: relative;
+  z-index: 1;
+  color: #eadbcb;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(5rem, 11vw, 9rem);
+  font-weight: 700;
+  letter-spacing: -0.1em;
+  line-height: 1;
+  text-shadow: 0 0 42px rgba(196, 107, 31, 0.18);
+  transform: translateX(-0.05em);
+}
+
+.whoami-visual-caption {
+  right: 8%;
+  bottom: 8%;
+  left: 8%;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.55rem;
+  white-space: nowrap;
+}
+
+/* tablet */
+@media (max-width: 900px) {
+  .whoami-inner {
+    gap: 24px;
+  }
+
+  .split {
+    width: 62%;
+  }
+
+  .whoami-visual {
+    width: 34%;
+  }
+}
+
+/* mobile */
+@media (max-width: 640px) {
+  .whoami-section {
+    padding: 50px 0;
+  }
+
+  .whoami-inner {
+    flex-direction: column;    
+    align-items: center;
+    text-align: center;
+  }
+
+  .split {
+    width: 100%;
+    text-align: center;
+    line-height: 1.7;
+  }
+
+  .whoami-visual {
+    width: min(320px, 90%);
+    aspect-ratio: 4 / 5;
+  }
+
+  .whoami-visual-eyebrow {
+    font-size: 0.55rem;
+  }
+
+  .whoami-visual-caption {
+    font-size: 0.48rem;
+  }
+}
+
+.whoami-word {
+  display: inline-block;
+  will-change: opacity;
+}

@@ -1,0 +1,3 @@
+export const aboutmeDescription = "I'm Akshat Pandey, a full-stack developer from Lucknow working mainly with the MERN stack. I led a team at HAL to build an ML-powered demand prediction dashboard, and I've built projects like MedKart and an AI Website Builder. I like clean code and interfaces that feel good to use."
+export const tagline = "I'm mostly the following"  
+export const tags = ["I DESIGN", "I DEVELOP", "I GET THINGS DONE"]
